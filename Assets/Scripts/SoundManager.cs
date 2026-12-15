@@ -3,15 +3,55 @@ using UnityEngine;
 
 public class SoundManager : MonoBehaviour
 {
+
+    public static SoundManager Instance { get; private set; }
+
+
     [SerializeField] private AudioClipRefsSO audioClipRefsSO;
 
 
-    DeliveryCounter deliveryCounter = DeliveryCounter.Instance;
-
+    private void Awake()
+    {
+        Instance = this;
+    }
+    DeliveryCounter deliveryCounter;
     private void Start()
     {
+        deliveryCounter = DeliveryCounter.Instance;
+
         DeliveryManager.Instance.OnRecipeSuccess += DeliveryManager_OnRecipeSuccess;
         DeliveryManager.Instance.OnRecipeFailed += DeliveryManager_OnRecipeFailed;
+
+        CuttingCounter.OnAnyCut += CuttingCounter_OnAnyCut;
+
+        Player.Instance.OnPickedSomething += Player_OnPickedSomething;
+
+        BaseCounter.OnAnyObjectPlacedHere += BaseCounter_OnAnyObjectPlacedHere;
+
+        TrashCounter.OnAnyObjectTrashed += TrashCounter_OnAnyObjectTrashed;
+    }
+
+    private void TrashCounter_OnAnyObjectTrashed(object sender, EventArgs e)
+    {
+        TrashCounter trashCounter = sender as TrashCounter;
+        PlaySound(audioClipRefsSO.trashAudioClips, trashCounter.transform.position);
+    }
+
+    private void BaseCounter_OnAnyObjectPlacedHere(object sender, EventArgs e)
+    {
+        BaseCounter baseCounter = sender as BaseCounter;
+        PlaySound(audioClipRefsSO.objectDropAudioClips, baseCounter.transform.position);
+    }
+
+    private void Player_OnPickedSomething(object sender, EventArgs e)
+    {
+        PlaySound(audioClipRefsSO.objectPickupAudioClips, Player.Instance.transform.position);
+    }
+
+    private void CuttingCounter_OnAnyCut(object sender, EventArgs e)
+    {
+        CuttingCounter cuttingCounter = sender as CuttingCounter;
+        PlaySound(audioClipRefsSO.choppingAudioClips, cuttingCounter.transform.position);
     }
 
     private void DeliveryManager_OnRecipeFailed(object sender, EventArgs e)
@@ -31,5 +71,11 @@ public class SoundManager : MonoBehaviour
     private void PlaySound(AudioClip audioClip, Vector3 position, float volume = 1.0f)
     {
         AudioSource.PlayClipAtPoint(audioClip, position, volume);
+    }
+
+
+    public void PlayFootstepSound(Vector3 position, float volume)
+    {
+        PlaySound(audioClipRefsSO.footstepAudioClips, position, volume);
     }
 }

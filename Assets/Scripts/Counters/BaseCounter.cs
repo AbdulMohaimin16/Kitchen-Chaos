@@ -1,7 +1,11 @@
+using System;
 using UnityEngine;
 
 public class BaseCounter : MonoBehaviour, IKitchenObjectParent
 {
+    public static event EventHandler OnAnyObjectPlacedHere;
+
+
     [SerializeField] private Transform counterTopPoint;
 
     private GetKitchenObjectType getKitchenObjectType;
@@ -23,6 +27,11 @@ public class BaseCounter : MonoBehaviour, IKitchenObjectParent
     public void SetKitchenObject(GetKitchenObjectType getKitchenObjectType)
     {
         this.getKitchenObjectType = getKitchenObjectType;
+
+        if (getKitchenObjectType != null)
+        {
+            OnAnyObjectPlacedHere?.Invoke(this, EventArgs.Empty);
+        }
     }
 
     public GetKitchenObjectType GetKitchenObject()

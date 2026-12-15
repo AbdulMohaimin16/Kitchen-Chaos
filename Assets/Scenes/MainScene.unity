@@ -477,6 +477,7 @@ GameObject:
   m_Component:
   - component: {fileID: 240753034}
   - component: {fileID: 240753036}
+  - component: {fileID: 240753037}
   m_Layer: 0
   m_Name: PlayerController
   m_TagString: Untagged
@@ -520,6 +521,18 @@ MonoBehaviour:
   selectedCounter: {fileID: 0}
   kitchenObjectHoldPoint: {fileID: 199494468}
   playerInputScript: {fileID: 795520788}
+--- !u!114 &240753037
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 240753033}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a60c0fe59a1f2c4684f3675c9ec2635, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
 --- !u!1 &280822197
 GameObject:
   m_ObjectHideFlags: 0
@@ -3191,7 +3204,7 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: 7a05dfef8ff133848b3b25408c74021c, type: 3}
   m_PlayOnAwake: 1
-  m_Volume: 1
+  m_Volume: 0.5
   m_Pitch: 1
   Loop: 1
   Mute: 0
