@@ -14,11 +14,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   currentVersion: 1.01
   subtype: kitchenchaos
-  lastShownTimestamp: 1796977912
+  lastShownTimestamp: 1797257662
   lastUpdateResponse:
     version: 1.01
     versionUrl: https://unitycodemonkey.com
-  checkedLastUpdateTimestamp: 1796977912
+  checkedLastUpdateTimestamp: 1797257662
   lastQOTDResponse:
     questionId: 365
     questionText: 'What is the possible error in this code:
@@ -42,27 +42,26 @@ MonoBehaviour:
     answerC: 2 ticks at once
     answerD: 
     answerE: 
-  lastQotdTimestamp: 1796977913
+  lastQotdTimestamp: 1797257662
   lastDynamicHeaderResponse:
-    topImageUrl: https://codemonkeyexternal.blob.core.windows.net/external/Misc/codeMonkeyEndOfSummerBundleOct26.png
-    topText: Back for a limited time until the END OF SUMMER, 80% OFF all my Courses
-      and Games!
-    topLink: summerbundle
+    topImageUrl: https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/74e4e725-fcaa-469e-a88e-33487d2efce3/image.png
+    topText: My decades of indie dev experience applied to the AI age! Coming soon!
+    topLink: aigamedev
     bottomText: FREE Game Dev Insights every week straight to your inbox!
     bottomLink: gamedevreport
-  lastDynamicHeaderTimestamp: 1796977913
+  lastDynamicHeaderTimestamp: 1797257662
   websiteLatestMessage:
     text: <a href="https://cmonkey.co/freecourses">Check out all my FREE courses!
       Click here!</a>
-  websiteLatestMessageTimestamp: 1796977913
+  websiteLatestMessageTimestamp: 1797257662
   websiteLatestVideos:
     videos:
+    - youTubeId: AhRVSVxt3rM
+      title: Astra 6.3 is AWESOME for AI Game Dev!
     - youTubeId: rFCX-liiqVs
       title: Unity 6.7 is AWESOME! (and the future is even better!)
     - youTubeId: d9OVq0cPog8
       title: AI slop is NOT the problem with Steam!
     - youTubeId: HAmfeaEB2TE
       title: TOP 10 NEW Games, Made with Unity! (NOVEMBER 2026)
-    - youTubeId: Bcn8Tx_D5_U
-      title: I Made a Game in Unity Spark!
-  websiteLatestVideosTimestamp: 1796977913
+  websiteLatestVideosTimestamp: 1797257662
