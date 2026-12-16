@@ -44,11 +44,17 @@ public class Player : MonoBehaviour, IKitchenObjectParent
 
     private void PlayerInputScript_OnInteraction(object sender, System.EventArgs e)
     {
+        if (!GameManager.Instance.IsGamePlaying())
+            return;
+
         if (selectedCounter != null)
             selectedCounter.Interact(this);
     }
     private void PlayerInputScript_OnInteractionAlternate(object sender, System.EventArgs e)
     {
+        if (!GameManager.Instance.IsGamePlaying())
+            return;
+
         if (selectedCounter != null)
             selectedCounter.InteractAlternate(this);
     }
