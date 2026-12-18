@@ -14,11 +14,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   currentVersion: 1.01
   subtype: kitchenchaos
-  lastShownTimestamp: 1797422679
+  lastShownTimestamp: 1797560222
   lastUpdateResponse:
     version: 1.01
     versionUrl: https://unitycodemonkey.com
-  checkedLastUpdateTimestamp: 1797422679
+  checkedLastUpdateTimestamp: 1797560222
   lastQOTDResponse:
     questionId: 365
     questionText: 'What is the possible error in this code:
@@ -42,26 +42,26 @@ MonoBehaviour:
     answerC: 2 ticks at once
     answerD: 
     answerE: 
-  lastQotdTimestamp: 1797422679
+  lastQotdTimestamp: 1797560222
   lastDynamicHeaderResponse:
     topImageUrl: https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/74e4e725-fcaa-469e-a88e-33487d2efce3/image.png
     topText: My decades of indie dev experience applied to the AI age! Coming soon!
     topLink: aigamedev
     bottomText: FREE Game Dev Insights every week straight to your inbox!
     bottomLink: gamedevreport
-  lastDynamicHeaderTimestamp: 1797422679
+  lastDynamicHeaderTimestamp: 1797560222
   websiteLatestMessage:
     text: <a href="https://cmonkey.co/freecourses">Check out all my FREE courses!
       Click here!</a>
-  websiteLatestMessageTimestamp: 1797422679
+  websiteLatestMessageTimestamp: 1797560222
   websiteLatestVideos:
     videos:
+    - youTubeId: -oNkGEUtLsU
+      title: This Game Dev AI does what NO OTHER can do!
     - youTubeId: IdQ5M1649Wk
       title: 5,000 copies was a failure, 500 was a success. Why?
     - youTubeId: ZmEvKpmK17k
       title: TOP 10 FREE NEW Assets DECEMBER 2026!
     - youTubeId: AhRVSVxt3rM
       title: Astra 6.3 is AWESOME for AI Game Dev!
-    - youTubeId: rFCX-liiqVs
-      title: Unity 6.7 is AWESOME! (and the future is even better!)
-  websiteLatestVideosTimestamp: 1797422679
+  websiteLatestVideosTimestamp: 1797560222
