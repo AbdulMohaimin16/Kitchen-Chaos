@@ -87,6 +87,12 @@ public class GameManager : MonoBehaviour
         return countdownToStartTimer;
     }
 
+    public bool IsGameOver()
+    {
+        return state == State.GameOver;
+    }
+
+
     public float GetGamePlayingTimerNormalized()
     {
         return gamePlayingTimer / gamePlayingTimerMax;

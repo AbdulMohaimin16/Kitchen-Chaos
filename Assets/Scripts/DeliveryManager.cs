@@ -20,6 +20,8 @@ public class DeliveryManager : MonoBehaviour
     private float spawnRecipeTimerMax = 4f;
     private float waitingRecipeMax = 4f;
 
+    private int successfulRecipesAmount;
+
 
     private void Awake()
     {
@@ -83,6 +85,8 @@ public class DeliveryManager : MonoBehaviour
                 if (plateContentsMatchesRecipe)
                 {
                     // Player delivered the correct recipe
+
+                    successfulRecipesAmount++;
                     waitingrecipeSOList.RemoveAt(i);
 
                     OnRecipeCompleted?.Invoke(this, EventArgs.Empty);
@@ -101,5 +105,11 @@ public class DeliveryManager : MonoBehaviour
     public List<RecipeScriptableObject> GetWaitingRecipeSOList()
     {
         return waitingrecipeSOList;
+    }
+
+
+    public int GetSuccessfulRecipesAmount()
+    {
+        return successfulRecipesAmount;
     }
 }
